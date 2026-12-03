@@ -1,0 +1,1 @@
+C:\keil\ARM\ARMCC\bin\fromelf.exe --bin --output ./STM32F042K6U6-CAN/handBoot.bin ./STM32F042K6U6-CAN/handBoot.axf
